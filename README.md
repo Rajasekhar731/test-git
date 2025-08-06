@@ -1,2 +1,2 @@
-# test-git
+# tinkoo
 i test git hub 
